@@ -1,4 +1,4 @@
-# 🦺 ConstructionGuard-AI — Real-Time Helmet Detection for Construction Sites
+# 🦺 ConstructionGuard-AI Real-Time Helmet Detection for Construction Sites
 
 <div align="center">
 
@@ -70,17 +70,15 @@ Trained on a merged dataset of **12,542 images** from two sources.
 ```
 ConstructionGuard-AI/
 ├── best.pt                   # Trained YOLOv8s weights
-├── inference_video.py        # Video inference script (CLI)
 ├── notebooks/
 │   ├── training.ipynb        # Full training pipeline (Kaggle)
-│   └── inference_video.ipynb # Inference notebook (Kaggle)
 ├── input/                    # Sample input videos
-├── inference results/        # Output annotated videos
+├── inference results/        # Output results
 ├── model results/            # Training curves, confusion matrix, eval plots
 │   ├── training_curves.png
 │   ├── evaluation_plots.png
-│   └── dataset_statistics.png
-└── tools/                    # Utility scripts
+└── tools/
+│   └── inference_video.py        # Video inference script (CLI)
 ```
 
 ---
@@ -108,8 +106,8 @@ Two datasets merged and balanced for training:
 
 ```bash
 # Clone the repository
-git clone https://github.com/QadeerDev/ConstructionGuard-AI.git
-cd ConstructionGuard-AI
+git clone https://github.com/QadeerDev/ConstructionGuard-AI-Real-Time-Helmet-Detection-for-Construction-Sites.git
+cd ConstructionGuard-AI-Real-Time-Helmet-Detection-for-Construction-Sites
 
 # Install dependencies
 pip install ultralytics opencv-python torch
